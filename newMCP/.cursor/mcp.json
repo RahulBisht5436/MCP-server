@@ -1,0 +1,14 @@
+{
+    "mcpServers": {
+      "gnews": {
+        "command": "uv",
+        "args": [
+          "run",
+          "--directory",
+          "C:\\Users\\rahul\\OneDrive\\Documents\\GitHub\\MCP\\MCP-server\\newMCP",
+          "python",
+          "src/newmcp/server.py"
+        ]
+      }
+    }
+  }
