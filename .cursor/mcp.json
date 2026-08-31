@@ -2,6 +2,15 @@
   "mcpServers": {
     "firecrawl": {
       "url": "https://mcp.firecrawl.dev/v2/mcp"
+    },
+    "documentation-database": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "C:\\Users\\rahul\\OneDrive\\Documents\\GitHub\\MCP\\MCP-server\\mcp_server_inter",
+        "run",
+        "mcp-server-inter"
+      ]
     }
   }
 }
