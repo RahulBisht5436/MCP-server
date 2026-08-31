@@ -1,0 +1,18 @@
+{
+	"servers": {
+		"my-mcp-server-12660516": {
+			"url": "https://mcp.firecrawl.dev/v2/mcp",
+			"type": "http"
+		},
+		"microsoft/markitdown": {
+			"type": "stdio",
+			"command": "uvx",
+			"args": [
+				"markitdown-mcp@0.0.1a4"
+			],
+			"gallery": "https://api.mcp.github.com",
+			"version": "1.0.0"
+		}
+	},
+	"inputs": []
+}
